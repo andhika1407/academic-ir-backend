@@ -1,0 +1,13 @@
+{
+  "chunk_count": 56881,
+  "vocab_size": 1969538,
+  "matrix_shape": [
+    56881,
+    1969538
+  ],
+  "ngram_range": [
+    1,
+    2
+  ],
+  "sublinear_tf": true
+}

@@ -1,0 +1,71 @@
+# =========================================================
+# Git Ignore — Academic IR System
+# =========================================================
+
+# Python Virtual Environments
+venv/
+env/
+venv/
+.venv/
+
+# Environment Variables & Secrets
+.env
+.env.*
+.env
+.env.*
+!.env.example
+academic-ir-frontend/.env.local
+academic-ir-frontend/.env.*.local
+!academic-ir-frontend/.env.example
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Frontend Build & Dependencies
+node_modules/
+academic-ir-frontend/node_modules/
+.next/
+academic-ir-frontend/.next/
+out/
+dist/
+academic-ir-frontend/tsconfig.tsbuildinfo
+academic-ir-frontend/.turbo/
+
+# Large Document Data (PDF files & raw crawlers & archives)
+*.pdf
+*.PDF
+*.zip
+*.tar.gz
+*.7z
+data/raw/
+data/extracted/
+dataset_ocw_ui/
+data/raw/
+data/extracted/
+
+# SQLite Database (>100MB exceeds GitHub limits)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+database/*.db
+
+# Large Model Indices (>100MB)
+models/bm25_v1/
+
+# Logs & OS artifacts
+*.log
+scraper.log
+.DS_Store
+Thumbs.db
+
+# Internal Prompt / Development Planning Markdown Files
+Jalaskan.md
+academic_ir_revised_expert_plan.md
+antigravity-shadcn-mcp-setup.md
+academic-ir-frontend/AGENTS.md
+docs/plan.md
